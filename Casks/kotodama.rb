@@ -1,6 +1,6 @@
 cask "kotodama" do
-  version "0.1.11"
-  sha256 "1fba2bca4a836eca0231215e2fba461c83b39737248ca01843caef440b86fa78"
+  version "0.1.12"
+  sha256 "333009bbb2994daa5e22beac45592dd3d3255dbd2308a0aac238aa8e07dcd745"
 
   url "https://github.com/kojikono/kotodama/releases/download/v#{version}/kotodama-v#{version}-arm64.dmg"
   name "kotodama"
