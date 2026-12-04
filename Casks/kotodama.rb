@@ -15,10 +15,10 @@ cask "kotodama" do
 
   # Unsigned build: strip the Gatekeeper quarantine so it launches without the
   # right-click "Open" workaround.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/kotodama.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-cr", "{{appdir}}/kotodama.app"],
+        sudo: false
   end
 
   zap trash: "~/Library/Application Support/com.konokoji.kotodama"
